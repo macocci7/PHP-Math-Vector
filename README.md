@@ -415,7 +415,3 @@ This method returns a new vector, and the both original vectors remain in their 
 ## 7. LICENSE
 
 [MIT](LICENSE)
-
-***
-
-Copyright 2024 - 2025 macocci7.
